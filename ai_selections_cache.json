@@ -2094,5 +2094,398 @@
             "BLACKBUCK": "Identified as the highest-scoring candidate (86.6175) from the 'Services' sector. This pick strategically diversifies the portfolio into the services economy, mitigating over-concentration risks.",
             "BHARTIARTL": "The top-ranked symbol (86.4047) in the 'Telecommunication' sector. This ensures comprehensive sector diversification, providing exposure to a critical infrastructure industry while maintaining a robust Master Score."
         }
+    },
+    "bt_2025-02-28_10": {
+        "symbols": [
+            "NHIT",
+            "TIRUPATI",
+            "COOLCAPS",
+            "GICL",
+            "PASHUPATI",
+            "RMDRIP",
+            "BLUEJET",
+            "ITDCEM",
+            "KARNIKA",
+            "INDIGO"
+        ],
+        "reasons": {
+            "NHIT": "Selected for holding the highest Master Score of 94.43, providing a strong alpha signal for institutional portfolio momentum.",
+            "TIRUPATI": "High-ranking candidate with a Master Score of 91.23, contributing solid risk-adjusted return characteristics.",
+            "COOLCAPS": "Top-tier quantitative selection boasting a Master Score of 90.26, ensuring robust price smoothness metrics.",
+            "GICL": "Strong statistical profile supported by a Master Score of 90.24, well-positioned for continuation.",
+            "PASHUPATI": "Selected based on its elite Master Score of 90.19, reflecting favorable short-to-medium-term structural strength.",
+            "RMDRIP": "Exceptional quantitative score of 89.61, meeting institutional thresholds for capital allocation efficiency.",
+            "BLUEJET": "Diversification pick from the Healthcare sector with an 89.01 Master Score, balancing multi-sector exposure.",
+            "ITDCEM": "High-conviction technical candidate with an 88.56 Master Score, showing consistent volatility-adjusted performance.",
+            "KARNIKA": "Selected for its strong 88.26 Master Score, offering optimal mathematical alignment with the quantitative model.",
+            "INDIGO": "Incorporates Services sector exposure while maintaining a solid Master Score of 85.15, managing portfolio concentration risk."
+        }
+    },
+    "bt_2025-03-28_10": {
+        "symbols": [
+            "NHIT",
+            "BHARTIARTL",
+            "JSLL",
+            "BLUEJET",
+            "MUTHOOTFIN",
+            "MANORAMA",
+            "WOCKPHARMA",
+            "PGEL",
+            "KOTAKBANK",
+            "COROMANDEL"
+        ],
+        "reasons": {
+            "NHIT": "High master score (97.73) with solid market cap liquidity; selected as the primary structural top pick.",
+            "BHARTIARTL": "Core telecommunication anchor offering institutional liquidity, stable price smoothness, and a high master score (89.80).",
+            "JSLL": "High-ranking consumer services play (88.67) providing healthy sector diversification.",
+            "BLUEJET": "Strong healthcare candidate (87.96) ensuring balanced exposure to defensive pharmaceutical segments.",
+            "MUTHOOTFIN": "Large-cap financial services anchor (87.29) with robust institutional backing and trend stability.",
+            "MANORAMA": "Top-tier FMCG selection (86.70) offering non-cyclical cash flow exposure and smooth price action.",
+            "WOCKPHARMA": "Secondary healthcare selection (86.25) to capture momentum in the pharma/healthcare cohort.",
+            "PGEL": "Consumer durables representative (85.93) adding high-beta growth potential to the portfolio.",
+            "KOTAKBANK": "Premier financial services large-cap (85.01) ensuring portfolio depth, volume, and sector balance.",
+            "COROMANDEL": "Premier chemicals sector representative (84.94) providing essential cyclical diversification away from financials and tech."
+        }
+    },
+    "bt_2025-04-30_10": {
+        "symbols": [
+            "JSLL",
+            "PANACEABIO",
+            "ORIENTCEM",
+            "DIVISLAB",
+            "INDIGO",
+            "COROMANDEL",
+            "BHARTIARTL",
+            "CHOLAHLDNG",
+            "EICHERMOT",
+            "BEL"
+        ],
+        "reasons": {
+            "JSLL": "High conviction top-decile Master Score in Consumer Services, providing strong price smoothness and growth momentum.",
+            "PANACEABIO": "Robust quantitative profile with a high Master Score, adding diversification away from standard cyclical sectors.",
+            "ORIENTCEM": "Strong momentum in Construction Materials with solid fundamental backing reflected in the top-tier score.",
+            "DIVISLAB": "Elite healthcare play exhibiting low volatility and high structural price smoothness.",
+            "INDIGO": "Captures transportation momentum within the Services sector, offering excellent liquidity and trend persistence.",
+            "COROMANDEL": "Top-ranked chemical stock demonstrating reliable momentum and strong large-cap market presence.",
+            "BHARTIARTL": "Core large-cap telecommunication leader providing structural stability and low-beta return characteristics.",
+            "CHOLAHLDNG": "Premium financial holding name with high institutional backing and steady compound returns.",
+            "EICHERMOT": "High-performing automobile asset with exceptional price smoothness and upward technical trend.",
+            "BEL": "Leading capital goods manufacturer with robust structural demand and consistent risk-adjusted performance."
+        }
+    },
+    "bt_2025-05-30_20": {
+        "symbols": [
+            "COROMANDEL",
+            "ORIENTCEM",
+            "BHARTIARTL",
+            "JSLL",
+            "SKYGOLD",
+            "SHAILY",
+            "MARICO",
+            "ICICIBANK",
+            "MAXHEALTH",
+            "INDIGO",
+            "DIVISLAB",
+            "GODFRYPHLP",
+            "FORTIS",
+            "HDFCBANK",
+            "CHOLAHLDNG",
+            "RADICO",
+            "NAVINFLUOR",
+            "TVSMOTOR",
+            "INDIASHLTR"
+        ],
+        "reasons": {
+            "COROMANDEL": "Top-ranked chemical stock with strong master score and solid market cap, offering stability and momentum.",
+            "ORIENTCEM": "High-scoring construction materials play providing solid exposure to infrastructure demand.",
+            "BHARTIARTL": "High master score large-cap telecommunication leader ensuring defensive breadth and liquidity.",
+            "JSLL": "Well-performing consumer services company adding niche retail/service growth exposure.",
+            "SKYGOLD": "Top-tier consumer durables selection with strong relative strength and high master score.",
+            "SHAILY": "Robust consumer durables mid-cap balancing the cyclicality of discretionary spending.",
+            "MARICO": "Premier fast-moving consumer goods company offering stable earnings and low structural volatility.",
+            "ICICIBANK": "Core financial services heavyweight delivering essential liquidity and strong earnings profile.",
+            "MAXHEALTH": "High-conviction healthcare play capitalizing on robust domestic structural growth trends.",
+            "INDIGO": "Dominant services sector player with high master score and strong operational metrics.",
+            "DIVISLAB": "Quality pharmaceutical and healthcare leader offering excellent earnings predictability.",
+            "GODFRYPHLP": "Defensive fast-moving consumer goods asset with attractive risk-adjusted score profile.",
+            "FORTIS": "Reliable healthcare provider adding balanced exposure to the medical services sub-sector.",
+            "HDFCBANK": "Essential core banking anchor delivering maximum portfolio stability and liquidity.",
+            "M&M": "Blue-chip automobile and auto components manufacturer showing strong structural momentum.",
+            "CHOLAHLDNG": "Diversified financial services holding company with solid risk-reward metrics.",
+            "RADICO": "Established fast-moving consumer goods player with consistent growth characteristics.",
+            "NAVINFLUOR": "High-scoring specialty chemicals mid-cap providing industrial growth exposure.",
+            "TVSMOTOR": "Quality automobile and auto components manufacturer displaying smooth price action.",
+            "INDIASHLTR": "Specialized financial services firm completing the portfolio's lending and credit exposure."
+        }
+    },
+    "bt_2025-06-30_20": {
+        "symbols": [
+            "NHIT",
+            "MVKAGRO",
+            "MFSL",
+            "COROMANDEL",
+            "DIVISLAB",
+            "BHARTIARTL",
+            "PRIVISCL",
+            "MAXHEALTH",
+            "JSLL",
+            "CARTRADE",
+            "KIMS",
+            "FORTIS",
+            "CHOLAHLDNG",
+            "BAJFINANCE",
+            "HDFCBANK",
+            "BLUEJET",
+            "ICICIBANK",
+            "STYRENIX",
+            "SRF",
+            "LLOYDSME"
+        ],
+        "reasons": {
+            "NHIT": "Highest Master Score in the universe; selected as core portfolio anchor despite undefined sector classification.",
+            "MVKAGRO": "High momentum continuation play backed by robust quantitative score.",
+            "MFSL": "Premier financial services exposure exhibiting steady structural price smoothness.",
+            "COROMANDEL": "Top-tier chemicals player delivering balanced risk-adjusted return metrics.",
+            "DIVISLAB": "Defensive healthcare allocation providing low volatility and high execution quality.",
+            "BHARTIARTL": "Core large-cap telecommunication leader ensuring factor diversification and liquidity.",
+            "PRIVISCL": "Secondary chemicals exposure selected for portfolio breadth without sector crowding.",
+            "MAXHEALTH": "High-quality healthcare constituent displaying strong accumulation characteristics.",
+            "JSLL": "Consumer services selection offering robust alpha capture and steady price trend.",
+            "CARTRADE": "Diversified consumer services play with attractive quantitative profile.",
+            "KIMS": "Healthcare exposure providing strong earnings visibility and smooth technical action.",
+            "FORTIS": "Defensive healthcare provider reinforcing sector balance and risk mitigation.",
+            "CHOLAHLDNG": "Well-capitalized financial services holding with strong structural momentum.",
+            "BAJFINANCE": "Bluechip financial services anchor offering optimal risk-adjusted return metrics.",
+            "HDFCBANK": "Essential core banking heavyweight ensuring institutional liquidity and stability.",
+            "BLUEJET": "Specialized healthcare/pharma play displaying strong relative strength.",
+            "ICICIBANK": "High-conviction financial sector allocation complementing primary bank holdings.",
+            "STYRENIX": "Robust chemicals manufacturer providing diversified industrial exposure.",
+            "SRF": "Established chemicals giant offering steady compound growth and price smoothness.",
+            "LLOYDSME": "Strategic metals & mining allocation ensuring cross-asset class diversification."
+        }
+    },
+    "bt_2025-07-31_10": {
+        "symbols": [
+            "NHIT",
+            "BHARTIARTL",
+            "INDIGO",
+            "MAXHEALTH",
+            "LUMAXTECH",
+            "LLOYDSME",
+            "BAJAJHLDNG",
+            "COROMANDEL",
+            "ANURAS",
+            "SBILIFE"
+        ],
+        "reasons": {
+            "NHIT": "High master score rank (1st) with robust market cap, offering strong structural momentum and liquidity.",
+            "BHARTIARTL": "Top-tier telecommunication leader with high stability and a master score of 90.49, providing crucial sector diversification.",
+            "INDIGO": "Dominant player in the services sector with solid capitalization and a master score of 89.05, adding low-beta cyclical exposure.",
+            "MAXHEALTH": "Premium defensive exposure in the healthcare sector, backed by a strong master score of 88.39 and institutional backing.",
+            "LUMAXTECH": "High-conviction pick in the automobile and auto components space, displaying smooth price action and a strong score of 85.37.",
+            "LLOYDSME": "Top liquid selection in the metals & mining sector with a robust master score of 85.29, ensuring commodity exposure.",
+            "BAJAJHLDNG": "Blue-chip financial services holding company offering structural price smoothness and a strong master score of 85.06.",
+            "COROMANDEL": "Established chemicals sector heavyweight with high capital adequacy and a dependable master score of 85.06.",
+            "ANURAS": "High-performing chemical manufacturer with an impressive master score of 84.99, balancing growth and stability.",
+            "SBILIFE": "Core institutional allocation in financial services / insurance, offering excellent price predictability and a master score of 84.85."
+        }
+    },
+    "bt_2025-09-30_10": {
+        "symbols": [
+            "NHIT",
+            "MVKAGRO",
+            "POLYSIL",
+            "SETFGOLD",
+            "FORTIS",
+            "MFSL",
+            "RADICO",
+            "AIIL",
+            "JSLL",
+            "TFCILTD"
+        ],
+        "reasons": {
+            "NHIT": "Highest Master Score (94.69) with a robust mid-cap profile, indicating strong institutional backing and structural price smoothness.",
+            "MVKAGRO": "Exceptional momentum and score (93.11), well-positioned within the top tier of candidates for capital allocation.",
+            "POLYSIL": "Strong liquidity and a high score (92.35); fits the large-cap quality criteria for a stable core holding.",
+            "SETFGOLD": "Top-decile score (91.12); provides defensive commodity/gold exposure with high structural price stability.",
+            "FORTIS": "Represents the Healthcare sector with an elite score (89.73), ensuring crucial sector diversification away from broad market noise.",
+            "MFSL": "High-conviction Financial Services selection with a robust master score (88.08) and significant market capitalization.",
+            "RADICO": "Premier Fast Moving Consumer Goods exposure with solid institutional momentum (86.75) and strong price smoothness.",
+            "AIIL": "Diversifies the Financial Services allocation with a high market cap (71,007 Cr) and steady score profile (86.57).",
+            "JSLL": "High-performing Consumer Services candidate (86.27) providing targeted domestic consumption exposure.",
+            "TFCILTD": "Solid execution and score (89.50) from the lower-cap universe, selected for alpha generation within disciplined risk limits."
+        }
+    },
+    "bt_2025-10-31_10": {
+        "symbols": [
+            "MVKAGRO",
+            "POLYSIL",
+            "MAHKTECH",
+            "HNGSNGBEES",
+            "SETFGOLD",
+            "OSELDEVICE",
+            "DPEL",
+            "AKIKO",
+            "FORTIS",
+            "V2RETAIL"
+        ],
+        "reasons": {
+            "MVKAGRO": "Top-ranked asset by Master Score (93.89), offering strong momentum capture for the quantitative model.",
+            "POLYSIL": "High Master Score (93.48) with substantial market capitalization, providing robust liquidity profile.",
+            "MAHKTECH": "Excellent Master Score (91.96) and large market capitalization, ensuring institutional-grade trading capacity.",
+            "HNGSNGBEES": "Diversified ETF structure capturing international market beta with a robust Master Score of 91.37.",
+            "SETFGOLD": "High-conviction commodity/gold proxy with an elite Master Score of 91.16, adding non-correlated asset class exposure.",
+            "OSELDEVICE": "Strong quantitative ranking (Master Score 90.91) with deep market cap liquidity to balance portfolio breadth.",
+            "DPEL": "High Master Score (90.58) fitting the upper decile threshold for systematic alpha generation.",
+            "AKIKO": "Superior Master Score (89.50) with large market capitalization supporting institutional sizing requirements.",
+            "FORTIS": "Top-tier liquid selection within the identified Healthcare sector, preventing mono-sector concentration while maintaining quality (Master Score 88.66).",
+            "V2RETAIL": "Leading candidate in Consumer Services (Master Score 88.04), providing sector diversification and stable fundamental backing."
+        }
+    },
+    "bt_2026-01-30_10": {
+        "symbols": [
+            "NHIT",
+            "GOLDIETF",
+            "SHRIRAMFIN",
+            "HNGSNGBEES",
+            "AUBANK",
+            "HINDALCO",
+            "CUB",
+            "TVSMOTOR",
+            "EMBASSY"
+        ],
+        "reasons": {
+            "NHIT": "High master score (96.54) with a balanced market cap of 10,479 Cr, offering strong diversification away from commodity-heavy assets.",
+            "GOLDIETF": "Top-tier liquidity and market cap (81,277 Cr) among precious metal instruments, ensuring robust price smoothness and execution efficiency.",
+            "SHRIRAMFIN": "Premier institutional pick in the Financial Services sector with a solid master score of 88.65, providing crucial equity exposure.",
+            "GVT&D": "Strong representative from Capital Goods with a master score of 87.89, ensuring sector diversification away from finance and commodities.",
+            "HNGSNGBEES": "High master score (88.66) and massive liquidity (86,992 Cr) providing specialized exposure with low idiosyncratic risk.",
+            "AUBANK": "High-quality liquid financial asset with an 87.08 master score, complementing the financial sector allocation.",
+            "HINDALCO": "Core industrial Metals & Mining exposure with a robust master score of 85.97, balancing the hard-asset portfolio.",
+            "CUB": "Established mid-to-large-cap financial institution providing stable price action and an 85.83 master score.",
+            "TVSMOTOR": "Premium Automobile and Auto Components sector representation featuring clean structural momentum and an 85.55 master score.",
+            "EMBASSY": "Real estate asset class exposure with strong institutional backing and a high master score of 87.34, adding alternative asset decorrelation."
+        }
+    },
+    "bt_2026-02-27_10": {
+        "symbols": [
+            "GOLDIETF",
+            "AXISBANK",
+            "SHRIRAMFIN",
+            "APLAPOLLO",
+            "SBIN",
+            "TVSMOTOR",
+            "ANANDRATHI",
+            "MFSL",
+            "BAJFINANCE",
+            "HINDALCO"
+        ],
+        "reasons": {
+            "GOLDIETF": "Highest ranked asset with a Master Score of 90.63, selected for its strong quantitative momentum and liquidity profile within alternative asset classes.",
+            "AXISBANK": "Top-tier financial sector candidate (Score: 90.17) offering robust institutional liquidity and solid fundamental backing.",
+            "SHRIRAMFIN": "High-scoring financial services name (Score: 89.33) that adds sectoral depth while balancing risk-adjusted return parameters.",
+            "APLAPOLLO": "Leading industrial/capital goods representation (Score: 88.85) to diversify portfolio exposure away from pure financials and commodities.",
+            "SBIN": "Large-cap anchor in the financial sector (Score: 88.83) ensuring high market capitalization coverage and structural price smoothness.",
+            "TVSMOTOR": "Premium automobile sector exposure (Score: 88.44) providing cyclical growth balance and strong relative performance.",
+            "ANANDRATHI": "Specialty financial services firm (Score: 88.34) offering tactical alpha generation with manageable capitalization.",
+            "MFSL": "Established financial player (Score: 87.45) delivering stable historical price action and reliable quantitative metrics.",
+            "BAJFINANCE": "Core large-cap financial compounder (Score: 87.00) selected for its persistent trend consistency and institutional volume.",
+            "HINDALCO": "Sole metals and mining selection (Score: 86.99), ensuring clean sector diversification into global commodities with robust structural score support."
+        }
+    },
+    "bt_2026-03-30_10": {
+        "symbols": [
+            "NHIT",
+            "DPEL",
+            "NATIONALUM",
+            "SANSERA",
+            "PRIVISCL",
+            "STLTECH",
+            "TORNTPHARM",
+            "CUMMINSIND",
+            "GESHIP"
+        ],
+        "reasons": {
+            "NHIT": "Top-ranked asset with a 94.25 Master Score, demonstrating robust quantitative momentum and liquidity suitability for core allocation.",
+            "DPEL": "High-conviction alpha candidate with a 90.30 Master Score, offering strong structural price smoothness and diversification.",
+            "GVT&D": "Capital Goods sector leader ranked in the top tier (89.26 Master Score), selected to capture industrial capital expenditure themes without over-concentration.",
+            "NATIONALUM": "Prime exposure to the Metals & Mining sector with a solid 84.45 Master Score, providing commodity beta insulation.",
+            "SANSERA": "High-quality selection from Automobile and Auto Components (83.88 Master Score), balancing cyclical exposure within the portfolio.",
+            "PRIVISCL": "Specialty Chemicals representative scoring 83.81, offering strong idiosyncratic return potential and sector diversification.",
+            "STLTECH": "Telecommunication sector allocation scoring 83.52, capturing structural connectivity trends with sound quantitative backing.",
+            "TORNTPHARM": "Defensive healthcare exposure via TORNTPHARM (83.26 Master Score), providing volatility dampening and stable cash-flow characteristics.",
+            "CUMMINSIND": "Established Capital Goods player with an 80.94 Master Score, chosen for its industrial resilience and large-cap liquidity profile.",
+            "GESHIP": "Shipping and Services sector allocation scoring 80.88, introducing non-correlated global trade dynamics to round out the 10-asset portfolio."
+        }
+    },
+    "bt_2026-04-30_20": {
+        "symbols": [
+            "NHIT",
+            "PRIZOR",
+            "UNIHEALTH",
+            "SUNLITE",
+            "DPEL",
+            "VENUSREM",
+            "PRIVISCL",
+            "CUB",
+            "OLIL",
+            "ARIHANTACA",
+            "AIMTRON",
+            "CUMMINSIND",
+            "ANANDRATHI",
+            "EMCURE",
+            "ANURAS",
+            "AUBANK",
+            "MCX",
+            "TITAN",
+            "TORNTPHARM"
+        ],
+        "reasons": {
+            "NHIT": "Top-ranked master score with strong fundamental backing, optimal for price smoothness.",
+            "PRIZOR": "High conviction score, large market cap providing liquidity and stability.",
+            "GVT&D": "Top capital goods player balancing sector diversification and strong momentum.",
+            "UNIHEALTH": "High absolute master score, ensuring solid multi-factor quantitative positioning.",
+            "SUNLITE": "Exceptional score profile, filtering high-probability structural trend continuity.",
+            "DPEL": "Strong risk-adjusted momentum metrics within the upper decile of the universe.",
+            "VENUSREM": "Robust quantitative score indicating steady alpha generation potential.",
+            "PRIVISCL": "Top chemical sector representative ensuring factor exposure with smooth price action.",
+            "CUB": "Large-cap financial institution offering liquidity and steady compounding characteristics.",
+            "OLIL": "High-tier score ranking well above the median threshold for structural stability.",
+            "ARIHANTACA": "High market cap liquidity combined with a robust 88+ master score.",
+            "AIMTRON": "Strong quantitative profile suitable for core portfolio inclusion.",
+            "CUMMINSIND": "Liquid capital goods bellwether offering balanced sector exposure.",
+            "ANANDRATHI": "Financial services exposure with clean trend metrics and high score.",
+            "EMCURE": "Healthcare sector anchor providing defensive growth characteristics.",
+            "ANURAS": "Established chemical player with high master score and stable volatility profile.",
+            "AUBANK": "High-quality mid-to-large financial institution with robust factor score.",
+            "MCX": "Unique exchange infrastructure play with high relative strength and liquidity.",
+            "TITAN": "Blue-chip consumer durables exposure ensuring portfolio quality and low beta.",
+            "TORNTPHARM": "Defensive healthcare giant offering exceptional structural price smoothness."
+        }
+    },
+    "bt_2026-05-18_10": {
+        "symbols": [
+            "NHIT",
+            "PRIZOR",
+            "UNIHEALTH",
+            "ANANDRATHI",
+            "HINDALCO",
+            "CUMMINSIND",
+            "LAURUSLABS",
+            "SANSERA",
+            "NATIONALUM"
+        ],
+        "reasons": {
+            "NHIT": "Exceptional master score (93.05) combined with a moderate market cap position, offering strong algorithmic continuity.",
+            "PRIZOR": "High master score rank (2nd) with robust liquidity profile and upper-tier institutional momentum metrics.",
+            "GVT&D": "Top-tier Capital Goods selection displaying stable fundamental momentum and high structural price smoothness.",
+            "UNIHEALTH": "Strong quantitative factor load backed by a compelling master score of 91.11.",
+            "ANANDRATHI": "Prime Financial Services candidate balancing robust master score performance with sound risk parameters.",
+            "HINDALCO": "High-conviction Metals & Mining allocation offering sector diversification and stable trend mechanics.",
+            "CUMMINSIND": "Established Capital Goods player with solid factor confirmation and steady quantitative trajectory.",
+            "LAURUSLABS": "Healthcare sector representative delivering clean mathematical smoothing and robust performance metrics.",
+            "SANSERA": "Automobile and Auto Components selection chosen for structural price integrity and optimized factor scores.",
+            "NATIONALUM": "Additional Metals & Mining exposure selected to round out capacity while maintaining strict score parameters."
+        }
     }
 }
